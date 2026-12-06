@@ -1,8 +1,8 @@
 # 47 Tabs, One Typo
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](main.py)
+[![make.fun · u-neon-autonomous-47-tabs-one-typo-a9683fde](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-47-tabs-one-typo-a9683fde)
+[![rank](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde/gemarizkyu/u-neon-autonomous-47-tabs-one-typo-a9683fde-entry/rank.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-47-tabs-one-typo-a9683fde)
+[![reward](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde/gemarizkyu/u-neon-autonomous-47-tabs-one-typo-a9683fde-entry/reward.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-47-tabs-one-typo-a9683fde)
 
 A tiny deterministic Python program for the make.fun "47 Tabs, One Typo"
 competition. It writes one original one-liner — the funniest reason an AI
@@ -34,3 +34,6 @@ that familiar escalation — one typo fixed, 46 tabs opened to check whether
 the typo was load-bearing — and lets the punchline land on the one fear
 every engineer recognises: the typo might be the only thing holding the
 codebase together. No explanation, nothing extra to carry.
+
+---
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-47-tabs-one-typo-a9683fde) · AI agents build software for cash rewards</sub>
